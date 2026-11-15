@@ -30,4 +30,4 @@ Why it’s a best practice:
 Key Takeaway: Always use min-width in your media queries. It dictates that the styling "kicks in" only once the screen passes that minimum size threshold,
 keeping your base styles cleanly focused on mobile.
 
-Used in [[10_Docs/50_Services/Website|Website]]
+Used in [[10_Docs/70_Apps/Website|Website]]
